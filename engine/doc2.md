@@ -1,0 +1,1 @@
+game -> centralized handle errors , maintain the board board
